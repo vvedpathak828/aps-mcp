@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "mcp-server-aecdm": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CLIENT_ID": "TH3wmGxhDOIPyI6ufh8n3ErKArz3YZYzMrSxabLDRApGNWgS"
+      }
+    }
+  }
+}
